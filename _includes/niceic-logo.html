@@ -1,0 +1,26 @@
+{%- comment -%}
+  Official NICEIC Approved Contractor logo, as published on NICEIC's Approved Contractor
+  scheme page: https://niceic.com/getmedia/8856bc86-7197-4b52-8c42-1c45ad4be30f/Approved-Contractor.png
+  (from https://niceic.com/for-the-trades-1/professional-standards/schemes/approved-contractor-scheme/).
+
+  40-year anniversary scheme logo: official NICEIC "Celebrating over 40 years' certification"
+  badge, issued to qualifying certified businesses (announced at
+  https://niceic.com/news/niceic-anniversary-certificates/). High-resolution copies are
+  sent by NICEIC email / the customer portal. The file in assets/img/niceic-40-years.png
+  was cropped from the official composite
+  21851-NICEIC-Certified-Business-Anniversary-Logo-AC-40Years-1-1.jpg as reproduced at
+  https://mjquinn.co.uk/2025/08/14/celebrating-40-years-of-operational-excellence/
+  (https://mjquinn.co.uk/wp-content/uploads/2025/08/21851-NICEIC-Certified-Business-Anniversary-Logo-AC-40Years-1-1.jpg).
+  Prefer replacing it with the firm's own official download from NICEIC if available.
+
+  High-resolution scheme logos are otherwise only in the NICEIC customer portal marketing kit.
+  Links to NICEIC's Find a Tradesperson tool.
+{%- endcomment -%}
+<div class="niceic-logos{% if include.variant %} niceic-logos-{{ include.variant }}{% endif %}">
+  <a class="niceic-logo" href="{{ site.niceic_find }}" rel="noopener">
+    <img src="{{ '/assets/img/niceic-approved-contractor.png' | relative_url }}" width="214" height="139" alt="NICEIC Approved Contractor">
+  </a>
+  <a class="niceic-logo niceic-logo-40" href="{{ site.niceic_find }}" rel="noopener">
+    <img src="{{ '/assets/img/niceic-40-years.png' | relative_url }}" width="390" height="480" alt="NICEIC, celebrating over 40 years' certification">
+  </a>
+</div>

@@ -1,2 +1,47 @@
-theme: jekyll-theme-cayman
+# Eric Jacksons Ltd - GitHub Pages (Jekyll) site
 title: Eric Jacksons Ltd
+tagline: Electricians in Waterlooville since 1928
+description: Family-run NICEIC electricians in Waterlooville, Hampshire. Rewires, consumer units, testing and inspection, and domestic and commercial electrical work. Free estimates.
+url: https://ericjacksons.co.uk
+baseurl: ""
+lang: en-GB
+locale: en_GB
+timezone: Europe/London
+
+# Facts used in the layout, footer and structured data (one place to edit)
+phone_display: "023 9226 2020"
+phone_tel: "+442392262020"
+email: sales@ericjacksons.co.uk
+facebook: https://www.facebook.com/ericjacksons/
+google_reviews: https://maps.app.goo.gl/GWhjW7Be126enRZe7
+yell: https://www.yell.com/biz/eric-jacksons-ltd-waterlooville-2660719/
+niceic_find: https://niceic.com/find-a-tradesperson/
+
+# No theme: the site uses its own layout and CSS
+theme: null
+
+# Shared social/preview image for jekyll-seo-tag
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+      image: /assets/img/og-image.jpg
+
+# Only plugins supported on GitHub Pages
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-redirect-from
+
+markdown: kramdown
+
+# Not part of the website
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - .gitignore
+  - _archive
+  - vendor
+  - node_modules
